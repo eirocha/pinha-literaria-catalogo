@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo da Pinha Literária | Sementes, Brotos e Pinhões</title>
+  <meta name="description" content="Catálogo oficial de autores, serviços editoriais, níveis, Raízes e Pinhões da comunidade Pinha Literária.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Paleta editorial Pinha Literária: papel marfim, verde-araucária e ouro envelhecido */
+      --bg: #F9F8F4;
+      --surface: #FFFFFF;
+      --surface-tint: #F1EFE9;
+      --forest: #18342B;
+      --forest-mid: #23473B;
+      --forest-tint: #EAF1ED;
+      --forest-ink: #F7F5EF;
+      --forest-muted: #C3D4CC;
+
+      --ink: #1A1715;
+      --ink-muted: #524B45;
+      --amber: #9E671C;
+      --amber-light: #DFB066;
+      --line: #E2DDD4;
+      --line-strong: #C6BEB0;
+
+      --status-free: #1A5C38;
+      --status-busy: #9A4E10;
+
+      /* Disciplina tipográfica: 3 tamanhos fixos no corpo (nada abaixo de 13px) */
+      --text-heading: 1.375rem; /* 22px */
+      --text-body: 0.9375rem;   /* 15px */
+      --text-sm: 0.8125rem;     /* 13px */
+
+      --radius: 4px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: var(--text-body);
+      line-height: 1.55;
+      color: var(--ink);
+      background-color: var(--bg);
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .icon {
+      width: 16px;
+      height: 16px;
+      display: inline-block;
+      vertical-align: -3px;
+      flex-shrink: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    /* Cabeçalho fixo em verde-araucária sangrando desde y = 0 */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(24, 52, 43, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(223, 176, 102, 0.22);
+      color: var(--forest-ink);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 64px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--amber-light);
+      background: var(--surface);
+    }
+
+    .brand-wordmark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: var(--forest-ink);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-link {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--forest-muted);
+      text-decoration: none;
+      transition: color 180ms var(--ease);
+    }
+
+    .nav-link:hover {
+      color: var(--forest-ink);
+    }
+
+    .btn-header {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 18px;
+      border-radius: var(--radius);
+      background: var(--amber-light);
+      color: #1A140B;
+      border: 1px solid var(--amber-light);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .btn-header:hover {
+      background: #E8BF7B;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 18px;
+      border-radius: var(--radius);
+      background: var(--forest);
+      color: var(--forest-ink);
+      border: 1px solid var(--forest);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .btn-primary:hover {
+      background: var(--forest-mid);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--forest);
+      background: var(--forest-tint);
+    }
+
+    /* Faixa editorial de abertura (compacta, sem hero 100vh) */
+    .masthead-band {
+      position: relative;
+      background: var(--forest);
+      color: var(--forest-ink);
+      overflow: hidden;
+      padding: 34px 0 32px;
+      border-bottom: 3px solid var(--amber-light);
+    }
+
+    .botanical-mark {
+      position: absolute;
+      right: -18px;
+      top: -12px;
+      width: 310px;
+      height: 260px;
+      color: var(--amber-light);
+      opacity: 0.12;
+      pointer-events: none;
+    }
+
+    .intro-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.95fr);
+      gap: 32px;
+      align-items: end;
+    }
+
+    .page-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.3rem, 4.1vw, 3.35rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      color: var(--forest-ink);
+      text-wrap: balance;
+      max-width: 18ch;
+      margin-bottom: 10px;
+    }
+
+    .intro-copy {
+      font-size: var(--text-body);
+      color: var(--forest-muted);
+      max-width: 56ch;
+    }
+
+    .harvest-panel {
+      border-left: 2px solid var(--amber-light);
+      padding-left: 18px;
+    }
+
+    .harvest-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .harvest-label {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--forest-ink);
+    }
+
+    .harvest-value {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--amber-light);
+    }
+
+    .progress-track {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      min-width: 8px;
+      background: var(--amber-light);
+      border-radius: 999px;
+      transition: width 240ms var(--ease);
+    }
+
+    .harvest-meta {
+      font-size: var(--text-sm);
+      color: var(--forest-muted);
+    }
+
+    /* Diretório principal */
+    .workspace {
+      padding: 18px 0 56px;
+    }
+
+    /* Abas conectadas da Trilha */
+    .level-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      border-bottom: 1px solid var(--line);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .level-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .level-tab {
+      position: relative;
+      border: none;
+      background: transparent;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      transition: color 180ms var(--ease), border-color 180ms var(--ease);
+    }
+
+    .level-tab:hover {
+      color: var(--ink);
+    }
+
+    .level-tab[aria-selected="true"] {
+      color: var(--forest);
+      font-weight: 700;
+      border-bottom-color: var(--forest);
+    }
+
+    .tab-count {
+      color: var(--amber);
+      font-weight: 700;
+    }
+
+    .level-note {
+      padding: 10px 0 16px;
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    /* Barra de controles enxuta (linha única no desktop, gaveta sob demanda no mobile) */
+    .toolbar-shell {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .toolbar-primary {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+
+    .search-field {
+      position: relative;
+      flex: 1 1 200px;
+      min-width: 180px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .input-control,
+    .select-control {
+      width: 100%;
+      height: 40px;
+      padding: 0 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      outline: none;
+      transition: border-color 180ms var(--ease);
+    }
+
+    .search-field .input-control {
+      padding-left: 36px;
+    }
+
+    .input-control:focus,
+    .select-control:focus {
+      border-color: var(--forest);
+    }
+
+    .mobile-filter-toggle {
+      display: none;
+      height: 40px;
+      padding: 0 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      cursor: pointer;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+    }
+
+    .mobile-filter-toggle[aria-expanded="true"],
+    .mobile-filter-toggle.has-active {
+      border-color: var(--forest);
+      background: var(--forest-tint);
+      color: var(--forest);
+    }
+
+    .toolbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: nowrap;
+      flex-shrink: 0;
+    }
+
+    .toolbar-controls .select-control {
+      width: auto;
+      max-width: 172px;
+    }
+
+    .checkbox-control {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 40px;
+      padding: 0 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      white-space: nowrap;
+      user-select: none;
+      transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+    }
+
+    .checkbox-control:has(input:checked) {
+      border-color: var(--forest);
+      background: var(--forest-tint);
+      color: var(--forest);
+    }
+
+    .checkbox-control input {
+      accent-color: var(--forest);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    .segmented {
+      display: inline-flex;
+      height: 40px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .segmented button {
+      border: none;
+      background: transparent;
+      padding: 0 12px;
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: background-color 180ms var(--ease), color 180ms var(--ease);
+    }
+
+    .segmented button[aria-pressed="true"] {
+      background: var(--forest);
+      color: var(--forest-ink);
+    }
+
+    .match-toggle {
+      height: 40px;
+      padding: 0 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--forest);
+      background: var(--forest-tint);
+      color: var(--forest);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease), color 180ms var(--ease);
+    }
+
+    .match-toggle:hover,
+    .match-toggle[aria-expanded="true"] {
+      background: var(--forest);
+      color: var(--forest-ink);
+    }
+
+    /* Gaveta de Match rápido */
+    .match-drawer {
+      display: none;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      border: 1px solid var(--line-strong);
+      border-left: 3px solid var(--forest);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .match-drawer.open {
+      display: block;
+    }
+
+    .match-drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .match-drawer-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: var(--text-heading);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .match-drawer-sub {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    .match-drawer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 12px;
+      align-items: end;
+    }
+
+    .field-label {
+      display: block;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    /* Linha de contagem */
+    .results-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 20px;
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    .results-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .text-action {
+      border: none;
+      background: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--amber);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    /* Grade editorial de fichas (estilo catálogo impresso, sem caixas arredondadas genéricas) */
+    .members-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .members-grid.compact-mode {
+      grid-template-columns: 1fr;
+      gap: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .member-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: 22px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .member-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--forest);
+      transform: translateY(-2px);
+    }
+
+    .member-card.has-request {
+      border-top-color: var(--amber);
+    }
+
+    .member-card.is-match {
+      border-color: var(--forest);
+      border-top: 3px solid var(--forest);
+      background: #FCFDFC;
+    }
+
+    .match-note {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .member-heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius);
+      background: var(--forest-tint);
+      border: 1px solid rgba(24, 52, 43, 0.16);
+      color: var(--forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .member-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: var(--text-heading);
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+
+    .member-city {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .status-text {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      white-space: nowrap;
+      padding-top: 2px;
+    }
+
+    .status-livre {
+      color: var(--status-free);
+    }
+
+    .status-ocupado {
+      color: var(--status-busy);
+    }
+
+    /* Corpo da ficha: ofício em primeiro plano, pedido aberto destacado, gênero em itálico */
+    .member-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .member-field-label {
+      display: block;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .member-field-value {
+      font-size: var(--text-body);
+      color: var(--ink);
+      line-height: 1.48;
+    }
+
+    .request-callout {
+      border-left: 2px solid var(--amber);
+      padding-left: 12px;
+    }
+
+    .request-callout .member-field-label {
+      color: var(--amber);
+    }
+
+    .genre-line {
+      font-size: var(--text-body);
+      font-style: italic;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* Progresso da Trilha (completo quando já pontuou, discreto no início) */
+    .member-progress-full {
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .stats-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: var(--text-sm);
+    }
+
+    .level-name {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    .score-summary {
+      color: var(--ink-muted);
+    }
+
+    .xp-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    .xp-track {
+      flex: 1;
+      height: 4px;
+      background: var(--surface-tint);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .xp-fill {
+      height: 100%;
+      background: var(--amber);
+      border-radius: 999px;
+    }
+
+    .member-seals {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--amber);
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    .footer-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .ig-link {
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .ig-link:hover {
+      color: var(--forest);
+      text-decoration: underline;
+    }
+
+    .propose-link {
+      border: none;
+      background: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--forest);
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .propose-link:hover {
+      color: var(--amber);
+      transform: translateX(2px);
+    }
+
+    /* Modo Lista Compacta */
+    .compact-row {
+      display: grid;
+      grid-template-columns: minmax(190px, 1.1fr) minmax(240px, 2fr) auto auto;
+      gap: 18px;
+      align-items: center;
+      padding: 15px 6px;
+      border-bottom: 1px solid var(--line);
+      transition: background-color 160ms var(--ease);
+    }
+
+    .compact-row:hover {
+      background: var(--surface);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    /* Faixa editorial da Trilha (fechamento em verde-araucária) */
+    .economy-band {
+      background: var(--forest);
+      color: var(--forest-ink);
+      padding: 52px 0 56px;
+      border-top: 3px solid var(--amber-light);
+    }
+
+    .section-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--forest-ink);
+      margin-bottom: 10px;
+    }
+
+    .section-lead {
+      font-size: var(--text-body);
+      color: var(--forest-muted);
+      max-width: 64ch;
+      margin-bottom: 30px;
+    }
+
+    .economy-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    .economy-col {
+      border-top: 1px solid rgba(223, 176, 102, 0.4);
+      padding-top: 16px;
+    }
+
+    .economy-col h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: var(--text-heading);
+      font-weight: 700;
+      color: var(--amber-light);
+      margin-bottom: 10px;
+    }
+
+    .economy-col ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: var(--text-body);
+      color: var(--forest-ink);
+    }
+
+    /* Rodapé */
+    .site-footer {
+      background: #122620;
+      color: var(--forest-muted);
+      padding: 22px 0 30px;
+      font-size: var(--text-sm);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-weight: 600;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--forest-ink);
+      transition: color 180ms var(--ease);
+    }
+
+    .footer-links a:hover {
+      color: var(--amber-light);
+    }
+
+    /* Modal Propor Permuta */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 38, 32, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--bg);
+      border: 1px solid var(--line-strong);
+      border-top: 3px solid var(--forest);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .modal-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: var(--text-heading);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .modal-close {
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius);
+      font-size: 18px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-textarea {
+      width: 100%;
+      min-height: 112px;
+      padding: 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: var(--text-body);
+      line-height: 1.5;
+      resize: vertical;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .copy-status {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--status-free);
+      min-height: 20px;
+    }
+
+    @media (max-width: 1140px) {
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .toolbar-primary {
+        flex-wrap: wrap;
+      }
+      .toolbar-controls {
+        flex-wrap: wrap;
+        width: 100%;
+      }
+      .members-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .economy-grid {
+        grid-template-columns: 1fr;
+      }
+      .compact-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+    }
+
+    /* Mobile: primeira dobra abre direto nos autores, filtros ficam sob demanda */
+    @media (max-width: 640px) {
+      .container {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+      .header-inner {
+        min-height: 56px;
+      }
+      .nav-link {
+        display: none;
+      }
+      .brand-logo {
+        width: 32px;
+        height: 32px;
+      }
+      .brand-wordmark {
+        font-size: 1.45rem;
+      }
+      .masthead-band {
+        padding: 18px 0 18px;
+      }
+      .page-title {
+        font-size: 1.9rem;
+        margin-bottom: 6px;
+        max-width: none;
+      }
+      .intro-copy {
+        display: none;
+      }
+      .harvest-panel {
+        border-left: none;
+        padding-left: 0;
+        padding-top: 10px;
+        border-top: 1px solid rgba(223, 176, 102, 0.25);
+      }
+      .harvest-meta {
+        display: none;
+      }
+      .workspace {
+        padding: 10px 0 40px;
+      }
+      .level-tab {
+        padding: 10px 11px;
+      }
+      .level-note {
+        display: none;
+      }
+      .toolbar-shell {
+        margin-top: 10px;
+        margin-bottom: 10px;
+      }
+      .toolbar-primary {
+        flex-wrap: wrap;
+      }
+      .search-field {
+        flex: 1 1 0;
+        min-width: 0;
+      }
+      .mobile-filter-toggle {
+        display: inline-flex;
+      }
+      .toolbar-controls {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--line-strong);
+        border-radius: var(--radius);
+        background: var(--surface);
+      }
+      .toolbar-controls.mobile-open {
+        display: flex;
+      }
+      .toolbar-controls .select-control {
+        width: 100%;
+        max-width: none;
+      }
+      .results-bar {
+        gap: 4px;
+        padding-bottom: 8px;
+        margin-bottom: 14px;
+      }
+      .segmented {
+        width: 100%;
+      }
+      .segmented button {
+        flex: 1;
+      }
+      .match-drawer-grid {
+        grid-template-columns: 1fr;
+      }
+      .members-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .member-card {
+        padding: 18px 16px 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-link">
+        <img src="logo-pinha-literaria.jpg" alt="Logotipo Pinha Literária" class="brand-logo" onerror="this.style.display='none'">
+        <span class="brand-wordmark">Pinha Literária</span>
+      </a>
+      <nav class="nav-bar" aria-label="Links principais">
+        <a class="nav-link" href="https://docs.google.com/document/d/1NCJsH7CaBVcpv-taNtNgbzxhQfC-7AX-GDcMmAphaRQ/preview" target="_blank" rel="noopener">Guia Oficial</a>
+        <a class="nav-link" href="https://chat.whatsapp.com/HhlFNdEIQaZAeHB1bXzX9q" target="_blank" rel="noopener">Grupo WhatsApp</a>
+        <a class="btn-header" href="https://forms.gle/Pjq4oV67NTx9Mgcq5" target="_blank" rel="noopener">Cadastrar perfil</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="masthead-band">
+      <svg class="botanical-mark" viewBox="0 0 280 240" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path d="M250 18 C205 56, 165 110, 128 196"/>
+        <path d="M188 76 C158 64, 134 72, 114 96 C140 100, 168 94, 188 76 Z"/>
+        <path d="M168 112 C136 104, 110 116, 92 142 C122 142, 150 132, 168 112 Z"/>
+        <path d="M150 148 C122 142, 98 156, 82 182 C110 180, 136 168, 150 148 Z"/>
+        <path d="M198 62 C214 38, 236 28, 260 28 C246 48, 224 62, 198 62 Z"/>
+        <path d="M184 96 C214 88, 240 94, 262 114 C236 118, 208 112, 184 96 Z"/>
+        <path d="M166 132 C196 126, 222 136, 244 158 C216 158, 188 150, 166 132 Z"/>
+        <ellipse cx="212" cy="176" rx="28" ry="38" transform="rotate(-18 212 176)"/>
+        <path d="M192 154 L232 182 M186 170 L226 198 M194 190 L220 208"/>
+        <path d="M224 148 L194 188 M234 162 L202 204"/>
+      </svg>
+
+      <div class="container intro-grid">
+        <div>
+          <h1 class="page-title">Catálogo de Sementes, Brotos e Pinhões</h1>
+          <p class="intro-copy">Autores, revisores, capistas e leitores beta da Pinha Literária disponíveis para permuta voluntária.</p>
+        </div>
+        <div class="harvest-panel">
+          <div class="harvest-row">
+            <span class="harvest-label">Colheita do mês</span>
+            <span class="harvest-value" id="harvest-count">0 de 10 permutas</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="harvest-bar-wrap">
+            <div class="progress-fill" id="harvest-fill"></div>
+          </div>
+          <p class="harvest-meta" id="harvest-meta">Dezembro / 2026 · Meta coletiva para o catálogo no Instagram.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="container">
+        <div class="level-tabs" role="tablist" aria-label="Filtrar por nível na Trilha" id="level-tabs"></div>
+        <p class="level-note" id="level-note"></p>
+
+        <div class="toolbar-shell" aria-label="Filtros do catálogo">
+          <div class="toolbar-primary">
+            <div class="search-field">
+              <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="search-input" class="input-control" placeholder="Buscar por nome, serviço, gênero ou cidade...">
+            </div>
+
+            <button type="button" class="mobile-filter-toggle" id="btn-mobile-filters" aria-expanded="false" aria-controls="toolbar-controls">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+              <span id="mobile-filter-label">Filtros</span>
+            </button>
+
+            <div class="toolbar-controls" id="toolbar-controls">
+              <select id="service-select" class="select-control" aria-label="Filtrar por serviço oferecido">
+                <option value="Todos">Todos os serviços</option>
+                <option value="revisao">Revisão ortográfica</option>
+                <option value="beta">Leitura Beta e crítica</option>
+                <option value="capa">Capa, design e vídeo</option>
+                <option value="diagramacao">Diagramação e e-book</option>
+                <option value="divulgacao">Divulgação e blog</option>
+                <option value="publicacao">Publicação, edição e ISBN</option>
+                <option value="escrita">Escrita, roteiro e tradução</option>
+              </select>
+
+              <select id="sort-select" class="select-control" aria-label="Ordenar membros">
+                <option value="raizes">Mais Raízes</option>
+                <option value="pedidos">Pedidos abertos primeiro</option>
+                <option value="pinhoes">Mais Pinhões</option>
+                <option value="nome">Ordem alfabética</option>
+              </select>
+
+              <label class="checkbox-control">
+                <input type="checkbox" id="only-requests">
+                <span>Com pedido aberto</span>
+              </label>
+
+              <label class="checkbox-control">
+                <input type="checkbox" id="only-free">
+                <span>Somente livres</span>
+              </label>
+
+              <div class="segmented" role="group" aria-label="Modo de exibição">
+                <button type="button" id="view-cards" aria-pressed="true">Vitrine</button>
+                <button type="button" id="view-compact" aria-pressed="false">Lista</button>
+              </div>
+
+              <button type="button" class="match-toggle" id="btn-toggle-match" aria-expanded="false" aria-controls="match-drawer">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+                Match rápido
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="match-drawer" id="match-drawer">
+          <div class="match-drawer-head">
+            <h2 class="match-drawer-title">Encontrar par para permuta</h2>
+            <span class="match-drawer-sub">Destaca no topo quem oferece o que você precisa e precisa do que você oferece.</span>
+          </div>
+          <div class="match-drawer-grid">
+            <div>
+              <label class="field-label" for="match-need">Eu preciso de</label>
+              <select id="match-need" class="select-control">
+                <option value="">Qualquer serviço</option>
+                <option value="revisao">Revisão ortográfica / textual</option>
+                <option value="beta">Leitura Beta / Crítica / Resenha</option>
+                <option value="capa">Capa / Design / Ilustração / Vídeo</option>
+                <option value="diagramacao">Diagramação / E-book</option>
+                <option value="divulgacao">Divulgação / Blog</option>
+                <option value="publicacao">Publicação / Edição / ISBN</option>
+                <option value="escrita">Escrita / Roteiro / Tradução</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="match-offer">Eu posso oferecer</label>
+              <select id="match-offer" class="select-control">
+                <option value="">Opcional (para Match Duplo)</option>
+                <option value="revisao">Revisão ortográfica / textual</option>
+                <option value="beta">Leitura Beta / Crítica / Resenha</option>
+                <option value="capa">Capa / Design / Ilustração / Vídeo</option>
+                <option value="diagramacao">Diagramação / E-book</option>
+                <option value="divulgacao">Divulgação / Blog</option>
+                <option value="publicacao">Publicação / Edição / ISBN</option>
+                <option value="escrita">Escrita / Roteiro / Tradução</option>
+              </select>
+            </div>
+            <button type="button" class="btn-secondary" id="btn-clear-match">Limpar match</button>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <div class="results-left">
+            <span id="results-count">Carregando membros...</span>
+            <button type="button" class="text-action" id="btn-clear-all" style="display:none">Limpar filtros</button>
+          </div>
+          <span id="data-source">Sincronizando...</span>
+        </div>
+
+        <div class="members-grid" id="members-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="economy-band" aria-label="Regras da Trilha de Raízes e Pinhões">
+      <div class="container">
+        <h2 class="section-heading">Como funciona a Trilha de Raízes e Pinhões</h2>
+        <p class="section-lead">As trocas são voluntárias e sem custo financeiro entre membros. Cada entrega concluída no prazo gera pontos permanentes e moeda colaborativa registrados na planilha oficial.</p>
+        <div class="economy-grid">
+          <div class="economy-col">
+            <h3>Raízes (progresso permanente)</h3>
+            <ul>
+              <li>Semente (0 a 19 Raízes) até Guardião da Pinha (300+ Raízes).</li>
+              <li>Raiz Firme (60+) libera até duas permutas simultâneas.</li>
+              <li>Araucária (150+) garante prioridade em pedidos fixados no grupo.</li>
+            </ul>
+          </div>
+          <div class="economy-col">
+            <h3>Pinhões (moeda colaborativa)</h3>
+            <ul>
+              <li>Serviços geram 15 (leve), 30 (médio) ou 50 Pinhões (pesado).</li>
+              <li>Atendimentos no Banco de Tempo rendem 20% de bônus extra.</li>
+              <li>Resgates: pedido fixado (20 Pinhões) e vitrine no Instagram (40 Pinhões).</li>
+            </ul>
+          </div>
+          <div class="economy-col">
+            <h3>Selos automáticos</h3>
+            <ul>
+              <li>1ª Troca: liberado na primeira permuta concluída.</li>
+              <li>Palavra Cumprida: três entregas seguidas no prazo sem atraso.</li>
+              <li>Mão Estendida: dois atendimentos concluídos pelo Banco de Tempo.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Pinha Literária · Catálogo sincronizado com a Planilha Oficial (telefones e e-mails não são exibidos).</div>
+      <div class="footer-links">
+        <a href="https://chat.whatsapp.com/HhlFNdEIQaZAeHB1bXzX9q" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/pinha.literaria/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://docs.google.com/document/d/1NCJsH7CaBVcpv-taNtNgbzxhQfC-7AX-GDcMmAphaRQ/preview" target="_blank" rel="noopener">Guia Oficial</a>
+        <a href="https://t.me/+pS78q7thhl40OTBh" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="propose-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="modal-title" id="modal-title">Propor permuta</h2>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+      </div>
+      <p style="font-size:var(--text-sm);color:var(--ink-muted)">Copie a mensagem abaixo e envie no grupo oficial da Pinha Literária para combinar escopo e prazo.</p>
+      <textarea id="modal-message" class="modal-textarea"></textarea>
+      <div class="copy-status" id="copy-feedback"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="btn-copy-msg">Copiar mensagem</button>
+        <a class="btn-secondary" href="https://chat.whatsapp.com/HhlFNdEIQaZAeHB1bXzX9q" target="_blank" rel="noopener">Abrir grupo WhatsApp</a>
+        <a class="btn-secondary" id="btn-open-ig" href="#" target="_blank" rel="noopener" style="display:none">Ver Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycbyOvcms0Vzd5pVg0UxIV636_W_2gE7E5CDgK6F81_14j-m6p0L-rggWr-VnKiXRN9HG/exec';
+
+    const LEVELS = [
+      { id: 'Todos', label: 'Toda a rede', note: 'Mostrando todos os autores cadastrados. Filtre por serviço, pedidos abertos ou use o Match rápido.' },
+      { id: 'Semente', label: 'Semente', min: 0, next: 20, nextLabel: 'Broto', note: 'Semente (0 a 19 Raízes): membros recém-chegados prontos para inaugurar as primeiras permutas.' },
+      { id: 'Broto', label: 'Broto', min: 20, next: 60, nextLabel: 'Raiz Firme', note: 'Broto (20 a 59 Raízes): autores que já concluíram suas primeiras trocas na comunidade.' },
+      { id: 'Raiz Firme', label: 'Raiz Firme', min: 60, next: 150, nextLabel: 'Araucária', note: 'Raiz Firme (60 a 149 Raízes): libera até duas permutas simultâneas com histórico comprovado.' },
+      { id: 'Araucária', label: 'Araucária', min: 150, next: 300, nextLabel: 'Guardião da Pinha', note: 'Araucária (150 a 299 Raízes): veteranos da rede com prioridade em pedidos fixados.' },
+      { id: 'Guardião da Pinha', label: 'Guardião da Pinha', min: 300, next: 300, nextLabel: 'Nível máximo', note: 'Guardião da Pinha (300+ Raízes): Hall da Fama da comunidade e voz consultiva nas pautas.' }
+    ];
+
+    const SERVICES = [
+      { id: 'Todos', terms: [] },
+      { id: 'revisao', terms: ['revisao', 'ortograf', 'linguist'] },
+      { id: 'beta', terms: ['beta', 'resenha', 'leitura', 'critica'] },
+      { id: 'capa', terms: ['capa', 'design', 'artes', 'ilustr', 'fotograf', 'video'] },
+      { id: 'diagramacao', terms: ['diagrama', 'e-book', 'ebook'] },
+      { id: 'divulgacao', terms: ['divulg', 'blog'] },
+      { id: 'publicacao', terms: ['publica', 'isbn', 'editor', 'edicao'] },
+      { id: 'escrita', terms: ['escrit', 'dramaturg', 'roteir', 'poet', 'redator', 'tradut'] }
+    ];
+
+    const SNAPSHOT_FALLBACK = {
+      comunidade: 'Pinha Literária',
+      atualizadoEm: '2026-12-07T17:45:00-03:00',
+      colheita: {
+        titulo: 'Dezembro / 2026 · Meta coletiva para o catálogo no Instagram.',
+        meta: 10,
+        concluidas: 0
+      },
+      membros: [
+        { nome: 'Juliana Sampaio', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritora, Editora, Divulgação, Diagramação, Publicação, Registro ISBN, Artes / Vídeo', procura: 'Divulgação, Resenha / Leitura Beta, Diagramação, Capa / Design Gráfico, Ilustração', disponibilidade: 'A combinar', genero: 'Poesia, antologias e blog literário', status: 'Livre', cidade: 'Magé / RJ, Brasil', instagram: '@julianasampaio1828' },
+        { nome: 'Alisson Dias', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Dramaturgo, escritor, roteirista', procura: '', disponibilidade: '', genero: 'Teatro, roteiro de cinema e livro em finalização', status: 'Livre', cidade: 'Rio de Janeiro - RJ', instagram: '@alissondias.escritor' },
+        { nome: 'Chagas Rocha', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Publicação, Capa, Diagramação, Escrita Criativa', procura: '', disponibilidade: 'Imediata', genero: 'Ficção e não-ficção (com suporte de IA)', status: 'Livre', cidade: 'Litoral do Ceará - CE', instagram: '@rocha.epub' },
+        { nome: 'Kell', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Revisão ortográfica', procura: '', disponibilidade: '', genero: 'Sem preferência de gênero (exceto artigos científicos / ABNT)', status: 'Livre', cidade: 'Mairinque - SP', instagram: '' },
+        { nome: 'Randerson Figueiredo', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Revisão ortográfica', procura: 'Leitura crítica', disponibilidade: 'Imediata', genero: 'Romance e aforismos', status: 'Livre', cidade: 'Fortaleza - CE', instagram: '@randerson.figueiredo' },
+        { nome: 'Belle Alexandre', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritora', procura: 'Leitura beta (conto Os Três Demônios, ~10 págs.)', disponibilidade: '', genero: 'Terror, sci-fi, fantasia sombria e drama', status: 'Livre', cidade: 'Rio de Janeiro - RJ', instagram: '' },
+        { nome: 'Joelson Calunga', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor', procura: '', disponibilidade: '', genero: '', status: 'Livre', cidade: 'Angola', instagram: '' },
+        { nome: 'Emilly', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritora', procura: 'Leitura beta / espaço para publicar romance em capítulos; aprender inglês', disponibilidade: '', genero: 'Romance (em andamento)', status: 'Livre', cidade: 'Linhares - ES', instagram: '' },
+        { nome: 'Cosmar Edmore', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor', procura: 'Revisão de textos (3 livros escritos)', disponibilidade: '', genero: 'Miscelânea, romance e ensaio reflexivo', status: 'Livre', cidade: 'Maputo / Matola (Moçambique)', instagram: '' },
+        { nome: 'Alberto Kuzoma (Albert Lenoir)', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Professor de inglês e francês, escritor, tradutor, editor e empreendedor', procura: '', disponibilidade: '', genero: 'Romance e livro técnico (produção literária e empreendedorismo)', status: 'Livre', cidade: 'São Paulo - SP (Angola)', instagram: '' },
+        { nome: 'Arthur Souto (Marcio José)', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Professor e escritor, publicação', procura: '', disponibilidade: '', genero: 'Infantil, romance histórico e terror psicológico', status: 'Livre', cidade: 'Santo André - SP', instagram: '@mundo_encantado_dos_livros' },
+        { nome: 'Gabriel N. S. Camara', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor, redator, edição, diagramação, revisão, design gráfico, composição musical e linguística', procura: '', disponibilidade: '', genero: 'Fantasia e ficção científica (O Apocalipse)', status: 'Livre', cidade: 'Rio de Janeiro - RJ', instagram: '' },
+        { nome: 'Jorge Yeto Muhongo da Silva', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor (teatro, poemas, romances e contos), ator e encenador', procura: '', disponibilidade: '', genero: 'Teatro, poesia, romances e contos', status: 'Livre', cidade: 'Moçâmedes, Namibe (Angola)', instagram: '' },
+        { nome: 'Júnia Paula da Silva', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritora de poesias, Escrita / Autoria', procura: 'Divulgação', disponibilidade: 'A combinar', genero: 'Poesia e terror gótico (5 livros publicados)', status: 'Livre', cidade: 'Andradas - MG', instagram: '@junia9142' },
+        { nome: 'Ivo Gunsch', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor, editor (Editora Umbrae), criação de e-books, programas para autores e consultoria gratuita', procura: 'Divulgação, Resenha/Beta-leitura e Outros', disponibilidade: '', genero: 'Fantasia, ficção científica e horror cósmico', status: 'Livre', cidade: 'Timbó - SC', instagram: '' },
+        { nome: 'Alexandre Queiroz Macedo', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Diretor de artes, fotografia, editor de vídeo, filmmaker, escritor', procura: '', disponibilidade: '', genero: 'Distopia (Mãe Ceres: Filhos da Revolução)', status: 'Livre', cidade: 'Goiânia - GO', instagram: '' },
+        { nome: 'Lurdino Inês', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Designer, escritor', procura: 'Revisão (livro O Sobrevivente)', disponibilidade: '', genero: 'Ficção (O Sobrevivente)', status: 'Livre', cidade: 'Nampula (Moçambique)', instagram: '' },
+        { nome: 'Gilmar', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor', procura: 'Divulgação, Resenha/Beta-leitura, Ilustração, Publicação e ISBN', disponibilidade: '', genero: 'Thriller de terror e mistério (Armário de Bonecas)', status: 'Livre', cidade: 'Matupá - MT', instagram: '@francisco_gilmar0' },
+        { nome: 'Leonardo Pacheco', nivel: 'Semente', raizes: 0, pinhoes: 0, permutas: 0, selos: [], oferece: 'Escritor, poeta e compositor (6 e-books e 1 livro físico)', procura: 'Diagramação e apoio na publicação (UICLAP)', disponibilidade: '', genero: 'Poesia e escrita reflexiva', status: 'Livre', cidade: 'Sapucaia do Sul - RS', instagram: '' }
+      ]
+    };
+
+    const state = {
+      data: null,
+      level: 'Todos',
+      service: 'Todos',
+      query: '',
+      onlyFree: false,
+      onlyRequests: false,
+      sort: 'pedidos',
+      view: 'cards',
+      matchNeed: '',
+      matchOffer: '',
+      isLive: false
+    };
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function normalizeText(str) {
+      return String(str || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function getInitials(name) {
+      const clean = String(name || '').replace(/\(.*?\)/g, '').trim();
+      const parts = clean.split(/\s+/).filter(Boolean);
+      if (!parts.length) return 'PL';
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+
+    function getLevelMeta(levelName) {
+      return LEVELS.find(l => l.id === levelName) || LEVELS[1];
+    }
+
+    function textMatchesService(text, serviceId) {
+      if (!serviceId || serviceId === 'Todos') return true;
+      const srv = SERVICES.find(s => s.id === serviceId);
+      if (!srv) return true;
+      const blob = normalizeText(text);
+      return srv.terms.some(t => blob.includes(t));
+    }
+
+    function getMatchScore(member) {
+      if (!state.matchNeed && !state.matchOffer) return { score: 0, label: '' };
+      const offersWhatINeed = state.matchNeed ? textMatchesService(member.oferece, state.matchNeed) : false;
+      const needsWhatIOffer = state.matchOffer ? textMatchesService(member.procura, state.matchOffer) : false;
+      if (state.matchNeed && state.matchOffer) {
+        if (offersWhatINeed && needsWhatIOffer) return { score: 3, label: 'Match Duplo' };
+        if (offersWhatINeed) return { score: 2, label: 'Oferece o que você precisa' };
+        if (needsWhatIOffer) return { score: 1, label: 'Procura o que você oferece' };
+        return { score: 0, label: '' };
+      }
+      if (state.matchNeed && offersWhatINeed) return { score: 2, label: 'Oferece o que você precisa' };
+      if (state.matchOffer && needsWhatIOffer) return { score: 1, label: 'Procura o que você oferece' };
+      return { score: 0, label: '' };
+    }
+
+    function getXpProgress(raizes, nivel) {
+      const meta = getLevelMeta(nivel);
+      const xp = Number(raizes) || 0;
+      if (meta.id === 'Guardião da Pinha') {
+        return { pct: 100, label: 'Nível máximo atingido' };
+      }
+      const span = Math.max(1, meta.next - meta.min);
+      const inside = Math.max(0, Math.min(span, xp - meta.min));
+      const pct = Math.round((inside / span) * 100);
+      const falta = Math.max(0, meta.next - xp);
+      return { pct, label: `Faltam ${falta} Raízes para ${meta.nextLabel}` };
+    }
+
+    function updateMobileFilterBadge() {
+      let activeCount = 0;
+      if (state.service !== 'Todos') activeCount++;
+      if (state.onlyFree) activeCount++;
+      if (state.onlyRequests) activeCount++;
+      if (state.matchNeed || state.matchOffer) activeCount++;
+      const btn = document.getElementById('btn-mobile-filters');
+      const label = document.getElementById('mobile-filter-label');
+      btn.classList.toggle('has-active', activeCount > 0);
+      label.textContent = activeCount > 0 ? `Filtros (${activeCount})` : 'Filtros';
+    }
+
+    function renderHarvest() {
+      const col = state.data.colheita || { titulo: 'Dezembro / 2026 · Meta coletiva da rede.', meta: 10, concluidas: 0 };
+      const meta = Math.max(1, Number(col.meta) || 10);
+      const concluidas = Number(col.concluidas) || 0;
+      const pct = Math.min(100, Math.round((concluidas / meta) * 100));
+
+      document.getElementById('harvest-count').textContent = `${concluidas} de ${meta} permutas (${pct}%)`;
+      document.getElementById('harvest-fill').style.width = `${Math.max(4, pct)}%`;
+      document.getElementById('harvest-bar-wrap').setAttribute('aria-valuenow', String(pct));
+      document.getElementById('harvest-meta').textContent = col.titulo || 'Meta coletiva mensal da comunidade.';
+
+      const sourceEl = document.getElementById('data-source');
+      if (state.isLive) {
+        const dt = state.data.atualizadoEm ? new Date(state.data.atualizadoEm) : new Date();
+        const hora = dt.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+        sourceEl.textContent = `Planilha ao vivo (${hora})`;
+      } else {
+        sourceEl.textContent = 'Prévia com snapshot da planilha';
+      }
+    }
+
+    function renderTabs() {
+      const membros = state.data.membros || [];
+      const counts = { Todos: membros.length };
+      LEVELS.slice(1).forEach(l => { counts[l.id] = 0; });
+      membros.forEach(m => {
+        const key = m.nivel || 'Semente';
+        counts[key] = (counts[key] || 0) + 1;
+      });
+
+      const tabsEl = document.getElementById('level-tabs');
+      tabsEl.innerHTML = LEVELS.map(l => `
+        <button type="button" role="tab" class="level-tab" aria-selected="${state.level === l.id ? 'true' : 'false'}" data-level="${escapeHtml(l.id)}">
+          <span>${escapeHtml(l.label)}</span>
+          <span class="tab-count">${counts[l.id] || 0}</span>
+        </button>
+      `).join('');
+
+      tabsEl.querySelectorAll('.level-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.level = btn.dataset.level;
+          renderTabs();
+          renderMembers();
+        });
+      });
+
+      const active = LEVELS.find(l => l.id === state.level) || LEVELS[0];
+      document.getElementById('level-note').textContent = active.note;
+    }
+
+    function openProposeModal(member) {
+      const firstName = String(member.nome || '').split(/\s+/)[0];
+      const offerSnippet = member.oferece ? member.oferece.split(',')[0].trim().toLowerCase() : 'uma permuta editorial';
+      const msg = `Oi ${firstName}, vi seu perfil no Catálogo da Pinha Literária e queria saber se você topa conversar sobre uma permuta envolvendo ${offerSnippet}. Podemos combinar os detalhes e prazos por aqui!`;
+
+      document.getElementById('modal-title').textContent = `Propor permuta com ${member.nome}`;
+      document.getElementById('modal-message').value = msg;
+      document.getElementById('copy-feedback').textContent = '';
+
+      const igBtn = document.getElementById('btn-open-ig');
+      const igClean = (member.instagram || '').replace(/^@/, '');
+      if (igClean) {
+        igBtn.href = `https://www.instagram.com/${encodeURIComponent(igClean)}/`;
+        igBtn.textContent = `Ver @${igClean}`;
+        igBtn.style.display = 'inline-flex';
+      } else {
+        igBtn.style.display = 'none';
+      }
+
+      document.getElementById('propose-modal').classList.add('open');
+    }
+
+    function renderMembers() {
+      const membros = state.data.membros || [];
+      const q = normalizeText(state.query.trim());
+      const hasActiveFilters = state.level !== 'Todos' || state.service !== 'Todos' || q || state.onlyFree || state.onlyRequests || state.matchNeed || state.matchOffer;
+      document.getElementById('btn-clear-all').style.display = hasActiveFilters ? 'inline' : 'none';
+      updateMobileFilterBadge();
+
+      const filtered = membros.map(m => ({ member: m, match: getMatchScore(m) })).filter(item => {
+        const m = item.member;
+        if (state.level !== 'Todos' && (m.nivel || 'Semente') !== state.level) return false;
+        if (state.service !== 'Todos' && !textMatchesService(m.oferece, state.service)) return false;
+        if (state.onlyFree && normalizeText(m.status) !== 'livre') return false;
+        if (state.onlyRequests && !String(m.procura || '').trim()) return false;
+        if ((state.matchNeed || state.matchOffer) && item.match.score === 0) return false;
+        if (!q) return true;
+        const blob = normalizeText([
+          m.nome, m.oferece, m.procura, m.genero, m.cidade, m.instagram, m.nivel
+        ].join(' '));
+        return blob.includes(q);
+      });
+
+      filtered.sort((a, b) => {
+        if (b.match.score !== a.match.score) return b.match.score - a.match.score;
+        const ma = a.member, mb = b.member;
+        if (state.sort === 'pedidos') {
+          const reqA = String(ma.procura || '').trim() ? 1 : 0;
+          const reqB = String(mb.procura || '').trim() ? 1 : 0;
+          if (reqB !== reqA) return reqB - reqA;
+          if ((mb.raizes || 0) !== (ma.raizes || 0)) return (mb.raizes || 0) - (ma.raizes || 0);
+        } else if (state.sort === 'pinhoes') {
+          if ((mb.pinhoes || 0) !== (ma.pinhoes || 0)) return (mb.pinhoes || 0) - (ma.pinhoes || 0);
+        } else if (state.sort === 'nome') {
+          return String(ma.nome || '').localeCompare(String(mb.nome || ''), 'pt-BR');
+        } else {
+          if ((mb.raizes || 0) !== (ma.raizes || 0)) return (mb.raizes || 0) - (ma.raizes || 0);
+          if ((mb.pinhoes || 0) !== (ma.pinhoes || 0)) return (mb.pinhoes || 0) - (ma.pinhoes || 0);
+        }
+        return String(ma.nome || '').localeCompare(String(mb.nome || ''), 'pt-BR');
+      });
+
+      const comPedido = filtered.filter(i => String(i.member.procura || '').trim()).length;
+      document.getElementById('results-count').textContent = filtered.length === 1
+        ? `1 autor encontrado (${comPedido} com pedido aberto)`
+        : `${filtered.length} autores encontrados (${comPedido} com pedido aberto)`;
+
+      const grid = document.getElementById('members-grid');
+      grid.classList.toggle('compact-mode', state.view === 'compact');
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state">Nenhum autor encontrado com esses filtros. Clique em Limpar filtros para ver toda a rede.</div>`;
+        return;
+      }
+
+      if (state.view === 'compact') {
+        grid.innerHTML = filtered.map((item, idx) => {
+          const m = item.member;
+          const isLivre = normalizeText(m.status) === 'livre';
+          const nivel = m.nivel || 'Semente';
+          return `
+            <article class="compact-row">
+              <div>
+                <h3 class="member-name">${escapeHtml(m.nome)}</h3>
+                <div class="member-city">${escapeHtml(m.cidade || 'Pinha Literária')}</div>
+              </div>
+              <div>
+                ${item.match.label ? `<div class="match-note">${escapeHtml(item.match.label)}</div>` : ''}
+                <div class="member-field-value"><strong>Oferece:</strong> ${escapeHtml(m.oferece || 'A combinar')}</div>
+                ${m.procura ? `<div class="member-city"><strong>Procura:</strong> ${escapeHtml(m.procura)}</div>` : ''}
+              </div>
+              <div>
+                <div class="level-name">${escapeHtml(nivel)}</div>
+                <div class="status-text ${isLivre ? 'status-livre' : 'status-ocupado'}">${escapeHtml(m.status || 'Livre')}</div>
+              </div>
+              <div>
+                <button type="button" class="propose-link" data-member-idx="${idx}">Propor permuta &rarr;</button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      } else {
+        grid.innerHTML = filtered.map((item, idx) => {
+          const m = item.member;
+          const isLivre = normalizeText(m.status) === 'livre';
+          const nivel = m.nivel || 'Semente';
+          const hasPoints = (Number(m.raizes) || 0) > 0 || (Number(m.pinhoes) || 0) > 0 || (Number(m.permutas) || 0) > 0;
+          const hasRequest = Boolean(String(m.procura || '').trim());
+          const prog = getXpProgress(m.raizes, nivel);
+          const igClean = (m.instagram || '').replace(/^@/, '');
+
+          const cardClasses = [
+            'member-card',
+            hasRequest ? 'has-request' : '',
+            item.match.score > 0 ? 'is-match' : ''
+          ].filter(Boolean).join(' ');
+
+          const progressHtml = hasPoints ? `
+            <div class="member-progress-full">
+              <div class="stats-line">
+                <span class="level-name">${escapeHtml(nivel)}</span>
+                <span class="score-summary">${Number(m.raizes) || 0} Raízes · ${Number(m.pinhoes) || 0} Pinhões</span>
+              </div>
+              <div class="xp-bar-row">
+                <div class="xp-track"><div class="xp-fill" style="width:${Math.max(4, prog.pct)}%"></div></div>
+                <span>${escapeHtml(prog.label)}</span>
+              </div>
+            </div>
+          ` : '';
+
+          const footerLeft = hasPoints
+            ? (igClean
+                ? `<a class="ig-link" href="https://www.instagram.com/${encodeURIComponent(igClean)}/" target="_blank" rel="noopener">@${escapeHtml(igClean)}</a>`
+                : `<span>${Number(m.permutas) || 0} permutas concluídas</span>`)
+            : `<span title="${escapeHtml(prog.label)}"><strong class="level-name">${escapeHtml(nivel)}</strong>${igClean ? ` · <a class="ig-link" href="https://www.instagram.com/${encodeURIComponent(igClean)}/" target="_blank" rel="noopener">@${escapeHtml(igClean)}</a>` : ''}</span>`;
+
+          return `
+            <article class="${cardClasses}">
+              ${item.match.label ? `<div class="match-note">${escapeHtml(item.match.label)}</div>` : ''}
+              <div class="card-top">
+                <div class="member-heading">
+                  <div class="monogram" aria-hidden="true">${escapeHtml(getInitials(m.nome))}</div>
+                  <div>
+                    <h3 class="member-name">${escapeHtml(m.nome)}</h3>
+                    ${m.cidade ? `<div class="member-city">${escapeHtml(m.cidade)}</div>` : ''}
+                  </div>
+                </div>
+                <span class="status-text ${isLivre ? 'status-livre' : 'status-ocupado'}">${escapeHtml(m.status || 'Livre')}</span>
+              </div>
+
+              ${(m.selos && m.selos.length) ? `<div class="member-seals">${escapeHtml(m.selos.join(' · '))}</div>` : ''}
+
+              <div class="member-fields">
+                ${m.oferece ? `
+                  <div>
+                    <span class="member-field-label">Oferece</span>
+                    <p class="member-field-value">${escapeHtml(m.oferece)}</p>
+                  </div>
+                ` : ''}
+                ${hasRequest ? `
+                  <div class="request-callout">
+                    <span class="member-field-label">Procura em troca</span>
+                    <p class="member-field-value">${escapeHtml(m.procura)}</p>
+                  </div>
+                ` : ''}
+                ${m.genero ? `<p class="genre-line">${escapeHtml(m.genero)}</p>` : ''}
+              </div>
+
+              ${progressHtml}
+
+              <div class="card-footer">
+                <div class="footer-meta">${footerLeft}</div>
+                <button type="button" class="propose-link" data-member-idx="${idx}">Propor permuta &rarr;</button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      grid.querySelectorAll('.propose-link').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = filtered[Number(btn.dataset.memberIdx)];
+          if (item && item.member) openProposeModal(item.member);
+        });
+      });
+    }
+
+    async function loadCatalog() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const apiBase = urlParams.get('api') || DEFAULT_API_URL;
+
+      if (apiBase) {
+        try {
+          const sep = apiBase.includes('?') ? '&' : '?';
+          const res = await fetch(`${apiBase}${sep}api=catalogo`, { redirect: 'follow' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const payload = await res.json();
+          if (payload && Array.isArray(payload.membros)) {
+            state.data = payload;
+            state.isLive = true;
+          }
+        } catch (err) {
+          console.warn('Falha ao buscar API ao vivo, usando snapshot local:', err);
+        }
+      }
+
+      if (!state.data) {
+        state.data = SNAPSHOT_FALLBACK;
+        state.isLive = false;
+      }
+
+      document.getElementById('sort-select').value = state.sort;
+      renderHarvest();
+      renderTabs();
+      renderMembers();
+    }
+
+    document.getElementById('search-input').addEventListener('input', e => {
+      state.query = e.target.value;
+      renderMembers();
+    });
+
+    document.getElementById('btn-mobile-filters').addEventListener('click', () => {
+      const panel = document.getElementById('toolbar-controls');
+      const btn = document.getElementById('btn-mobile-filters');
+      const open = panel.classList.toggle('mobile-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    document.getElementById('service-select').addEventListener('change', e => {
+      state.service = e.target.value;
+      renderMembers();
+    });
+
+    document.getElementById('sort-select').addEventListener('change', e => {
+      state.sort = e.target.value;
+      renderMembers();
+    });
+
+    document.getElementById('only-requests').addEventListener('change', e => {
+      state.onlyRequests = e.target.checked;
+      renderMembers();
+    });
+
+    document.getElementById('only-free').addEventListener('change', e => {
+      state.onlyFree = e.target.checked;
+      renderMembers();
+    });
+
+    document.getElementById('view-cards').addEventListener('click', () => {
+      state.view = 'cards';
+      document.getElementById('view-cards').setAttribute('aria-pressed', 'true');
+      document.getElementById('view-compact').setAttribute('aria-pressed', 'false');
+      renderMembers();
+    });
+
+    document.getElementById('view-compact').addEventListener('click', () => {
+      state.view = 'compact';
+      document.getElementById('view-compact').setAttribute('aria-pressed', 'true');
+      document.getElementById('view-cards').setAttribute('aria-pressed', 'false');
+      renderMembers();
+    });
+
+    document.getElementById('btn-toggle-match').addEventListener('click', () => {
+      const drawer = document.getElementById('match-drawer');
+      const btn = document.getElementById('btn-toggle-match');
+      const open = drawer.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    document.getElementById('match-need').addEventListener('change', e => {
+      state.matchNeed = e.target.value;
+      renderMembers();
+    });
+
+    document.getElementById('match-offer').addEventListener('change', e => {
+      state.matchOffer = e.target.value;
+      renderMembers();
+    });
+
+    document.getElementById('btn-clear-match').addEventListener('click', () => {
+      state.matchNeed = '';
+      state.matchOffer = '';
+      document.getElementById('match-need').value = '';
+      document.getElementById('match-offer').value = '';
+      renderMembers();
+    });
+
+    document.getElementById('btn-clear-all').addEventListener('click', () => {
+      state.level = 'Todos';
+      state.service = 'Todos';
+      state.query = '';
+      state.onlyFree = false;
+      state.onlyRequests = false;
+      state.matchNeed = '';
+      state.matchOffer = '';
+      document.getElementById('search-input').value = '';
+      document.getElementById('service-select').value = 'Todos';
+      document.getElementById('only-free').checked = false;
+      document.getElementById('only-requests').checked = false;
+      document.getElementById('match-need').value = '';
+      document.getElementById('match-offer').value = '';
+      renderTabs();
+      renderMembers();
+    });
+
+    document.getElementById('modal-close').addEventListener('click', () => {
+      document.getElementById('propose-modal').classList.remove('open');
+    });
+
+    document.getElementById('propose-modal').addEventListener('click', e => {
+      if (e.target.id === 'propose-modal') {
+        e.target.classList.remove('open');
+      }
+    });
+
+    document.getElementById('btn-copy-msg').addEventListener('click', async () => {
+      const textarea = document.getElementById('modal-message');
+      const feedback = document.getElementById('copy-feedback');
+      try {
+        await navigator.clipboard.writeText(textarea.value);
+        feedback.textContent = 'Mensagem copiada! Agora é só colar no grupo da Pinha Literária.';
+      } catch (err) {
+        textarea.select();
+        document.execCommand('copy');
+        feedback.textContent = 'Mensagem selecionada e copiada!';
+      }
+    });
+
+    loadCatalog();
+  </script>
+</body>
+</html>
